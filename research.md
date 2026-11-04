@@ -7,6 +7,11 @@ title: Research
 
 <h2>Preprints</h2>
 <ul>  
+    <li>
+     <b>Representations of Bound Quivers over $\mathbb{F}_1$ and Hall Algebras.</b><br>
+      <strong>Changjian FU</strong>,Xuelian Xiao<br>
+        <a href="https://arxiv.org/abs/arXiv:2611.02904"><div class="color-button">arXiv:2611.02904</div></a><br>
+    </li>
      <li>
         <b>Acyclic quantum cluster algebras via Hall algebras associated to cluster categories.</b><br>
       <strong>Changjian FU</strong>, Haicheng Zhang<br>
