@@ -32,11 +32,7 @@ title: Research
       <strong>Changjian FU</strong>, Zhanhong LIANG, Yinzhi WANG<br>
         <a href="https://arxiv.org/abs/arXiv:2605.16854"><div class="color-button">arXiv:2605.16854 </div></a><br>
       </li>
-     <li>
-        <b>From quantum groups to quantum cluster algebras.</b><br>
-      <strong>Changjian FU</strong>, Haicheng Zhang<br>
-        <a href="https://arxiv.org/abs/arXiv:2511.14240 "><div class="color-button">arXiv:2511.14240</div></a><br>
-    </li>
+     
      <li>
         <b>$f$-vectors and $F$-invariant in generalized cluster algebras.</b><br>
        Huihui YE, <strong> Changjian FU</strong><br>
@@ -64,6 +60,12 @@ title: Research
 
 <h2>Publications</h2>
 <ul>
+    <li>
+        <b>"From quantum groups to quantum cluster algebras"</b><br>
+      <strong>Changjian FU</strong>, Haicheng Zhang<br>
+         <i> J. Pure Appl. Algebra  </i>   231 (2027), no. 1, 108462.
+        <a href="https://doi.org/10.1016/j.jpaa.2026.108462"><div class="color-button">DOI0</div></a><br>
+    </li>
       <li>
         <b>"On endomorphism algebras of silting complexes over hereditary abelian categories"</b><br>
       Wei DAI,<strong>Changjian FU</strong>, Liangang PENG<br>
