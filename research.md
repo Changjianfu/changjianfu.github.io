@@ -10,7 +10,7 @@ title: Research
      <li>
         <b>Quantum cluster algebras via Hall algebras associated to weighted projective lines.</b><br>
       <strong>Changjian FU</strong>, Haicheng Zhang<br>
-        <a href="https://arxiv.org/abs/ arXiv:2612.38736"><div class="color-button"> arXiv:2612.38736</div></a><br>
+        <a href="https://arxiv.org/abs/arXiv:2612.38736"><div class="color-button">arXiv:2612.38736</div></a><br>
     </li>
     <li>
      <b>Representations of Bound Quivers over $\mathbb{F}_1$ and Hall Algebras.</b><br>
